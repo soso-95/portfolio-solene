@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Solène Riout — Portfolio</title>
+  <meta name="description" content="Portfolio de Solène Riout — étudiante en Licence Pro CPSS, alternance chez Decathlon, intéressée par l'animation et le sport." />
+  <style>
+    :root{
+      --bg:#f7f7fb;
+      --card:#ffffff;
+      --accent:#1f7bd3;
+      --muted:#6b7280;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#111;line-height:1.45}
+    .container{max-width:980px;margin:28px auto;padding:20px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:110px;height:110px;border-radius:18px;background:linear-gradient(135deg,var(--accent),#5bb0ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:32px;flex:0 0 110px}
+    h1{margin:0;font-size:28px}
+    .sub{color:var(--muted);margin-top:6px}
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;margin-top:18px;box-shadow:0 6px 18px rgba(17,24,39,0.06)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+    h2{margin:0 0 12px 0;font-size:18px}
+    ul{margin:8px 0 0 16px;padding:0}
+    .meta{color:var(--muted);font-size:14px}
+    .badge{display:inline-block;background:#eef6ff;color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:600;font-size:13px;margin-right:8px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:#f1f5f9;border-radius:999px;padding:6px 10px;font-size:13px;color:#0f172a}
+    .project{border-left:3px solid var(--accent);padding:12px 14px;margin:10px 0;border-radius:8px;background:#fbfdff}
+    footer{margin-top:24px;text-align:center;color:var(--muted);font-size:14px;padding:18px}
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    a{color:var(--accent);text-decoration:none}
+    .small{font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <header>
+      <div class="avatar" aria-hidden="true">SR</div>
+      <div>
+        <h1>Solène Riout</h1>
+        <div class="sub">20 ans — Étudiante en 3ᵉ année de Licence Professionnelle CPSS (en alternance chez Decathlon)</div>
+        <div class="meta" style="margin-top:8px">
+          Organisée • Rigoureuse • À l'écoute — Esprit d'équipe, Curiosité, Adaptabilité, Détermination
+        </div>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="about-title">
+      <h2 id="about-title">À propos</h2>
+      <p>Je suis actuellement en Licence Professionnelle CPSS, en alternance chez <strong>Decathlon</strong>. Passionnée par le sport et l'animation, je souhaite travailler dans un univers professionnel centré sur le <strong>sport</strong> ou l'<strong>éducation</strong>, particulièrement auprès des enfants. J'aime voyager — je profite de nombreuses expériences à l'international qui développent mon ouverture d'esprit et mon adaptabilité.</p>
+      <p class="small">Ancienne sportive de haut niveau en tennis de table, j'ai développé la persévérance et le sens du dépassement.</p>
+    </section>
+
+    <div class="grid" style="margin-top:18px">
+      <div>
+        <section class="card" aria-labelledby="parcours-title">
+          <h2 id="parcours-title">Parcours & expériences</h2>
+          <p class="meta"><strong>Formations</strong> : Baccalauréat technologique STMG → Licence Professionnelle CPSS (en cours).</p>
+
+          <div style="margin-top:12px">
+            <h3 style="margin:0 0 8px 0;font-size:15px">Projets scolaires marquants</h3>
+            <div class="project">
+              <strong>Casque de rugby innovant</strong> — Projet réalisé lors d'un séminaire en Écosse. Conception d'un produit sportif pour réduire les risques d'accidents : travail en équipe, prototypage et présentation.
+            </div>
+          </div>
+
+          <div style="margin-top:12px">
+            <h3 style="margin:0 0 8px 0;font-size:15px">Expériences professionnelles</h3>
+            <ul>
+              <li><strong>Alternance & stage — Decathlon</strong> : découverte du commerce sportif, relation client, travail en équipe.</li>
+              <li><strong>Stage en communication</strong> : création de contenus, aide à la stratégie sociale.</li>
+              <li><strong>Animatrice (job d'été)</strong> en colonie de vacances : gestion de groupes d'enfants, créativité, responsabilité.</li>
+              <li><strong>Bénévole</strong> lors d'un événement de golf : présentation du sport au public et sensibilisation.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="skills-title" style="margin-top:18px">
+          <h2 id="skills-title">Compétences</h2>
+
+          <p class="meta"><strong>Compétences techniques</strong></p>
+          <div class="skills" style="margin-top:8px">
+            <span class="skill">Gestion de projet</span>
+            <span class="skill">Événementiel</span>
+            <span class="skill">Management</span>
+            <span class="skill">Communication</span>
+          </div>
+
+          <p style="margin-top:12px" class="meta"><strong>Soft skills</strong></p>
+          <div class="skills" style="margin-top:8px">
+            <span class="skill">Organisation</span>
+            <span class="skill">Esprit d'équipe</span>
+            <span class="skill">Persévérance</span>
+            <span class="skill">Adaptabilité</span>
+            <span class="skill">Curiosité</span>
+            <span class="skill">À l'écoute</span>
+          </div>
+
+          <p style="margin-top:12px" class="meta"><strong>Outils</strong></p>
+          <div class="skills" style="margin-top:8px">
+            <span class="skill">Canva</span>
+            <span class="skill">Instagram</span>
+            <span class="skill">Facebook</span>
+            <span class="skill">LinkedIn</span>
+            <span class="skill">TikTok</span>
+            <span class="skill">Word</span>
+            <span class="skill">Google Slides</span>
+            <span class="skill">Excel (bases)</span>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="achievements-title" style="margin-top:18px">
+          <h2 id="achievements-title">Réussites & fiertés</h2>
+          <ul>
+            <li><strong>Projet casque de rugby</strong> — réalisation collective pendant un séminaire international (Écosse).</li>
+            <li><strong>Obtention du BAFA</strong> — défi personnel qui m'a permis de sortir de ma zone de confort et de gagner en confiance et en aisance relationnelle.</li>
+            <li><strong>Voyages fréquents</strong> — voyager plusieurs fois par an m'a beaucoup apporté en ouverture d'esprit et autonomie.</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside>
+        <section class="card" aria-labelledby="aspirations-title">
+          <h2 id="aspirations-title">Aspirations</h2>
+          <p>Après ma licence, j'envisage de consacrer une année au monde de l'animation — tout en continuant à voyager — puis de m'orienter vers un métier mêlant <strong>sport</strong> et <strong>éducation</strong>, idéalement auprès d'enfants.</p>
+
+          <h3 style="margin-top:12px">Mon job de rêve</h3>
+          <p class="small">Un poste alliant encadrement d'enfants, activités sportives et opportunités de voyages à l'international.</p>
+
+          <div style="margin-top:14px">
+            <h3 style="margin:0 0 8px 0;font-size:15px">Citation qui m'inspire</h3>
+            <div class="badge">« Le plus grand danger, c’est de ne pas prendre de risque. » — Mark Zuckerberg</div>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="project-title" style="margin-top:18px">
+          <h2 id="project-title">Projet à valoriser</h2>
+          <div class="project">
+            <strong>Casque de rugby — projet prototype</strong>
+            <p class="small" style="margin-top:6px">Concept présenté en Écosse : démarche sécurité & prévention, travail en équipe pluridisciplinaire, présentation devant un jury.</p>
+          </div>
+
+          <h3 style="margin-top:10px">Disponibilités</h3>
+          <p class="small">Ouverte à des opportunités en alternance, stage ou mission dans les secteurs du sport et de l'éducation.</p>
+        </section>
+
+        <section class="card" aria-labelledby="contact-title" style="margin-top:18px">
+          <h2 id="contact-title">Contact</h2>
+          <div class="contact-list">
+            <div class="small"><strong>Nom :</strong> Solène Riout</div>
+            <div class="small"><strong>Âge :</strong> 20 ans</div>
+            <div class="small"><strong>Statut :</strong> Étudiante LP CPSS — alternance Decathlon</div>
+            <div style="margin-top:8px">
+              <a href="#" aria-label="Lien vers Instagram">Instagram</a> •
+              <a href="#" aria-label="Lien vers LinkedIn">LinkedIn</a> •
+              <a href="#" aria-label="Lien vers TikTok">TikTok</a>
+            </div>
+            <div class="small" style="margin-top:10px">Email : <a href="mailto:ton.email@example.com">ton.email@example.com</a> (remplace par ton adresse)</div>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      <div class="small">Merci de votre visite — Portfolio de <strong>Solène Riout</strong></div>
+    </footer>
+  </main>
+</body>
+</html>
