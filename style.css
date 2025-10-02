@@ -1,0 +1,103 @@
+:root {
+  --bg: #f7f7fb;
+  --card: #ffffff;
+  --accent: #1f7bd3;
+  --muted: #6b7280;
+  --radius: 12px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #111;
+  line-height: 1.45;
+}
+.container {
+  max-width: 980px;
+  margin: 28px auto;
+  padding: 20px;
+}
+header {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--accent), #5bb0ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 32px;
+  flex: 0 0 110px;
+}
+h1 { margin: 0; font-size: 28px; }
+.sub { color: var(--muted); margin-top: 6px; }
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin-top: 18px;
+  box-shadow: 0 6px 18px rgba(17,24,39,0.06);
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 18px;
+}
+@media (max-width:900px){
+  .grid { grid-template-columns: 1fr; }
+}
+h2 { margin: 0 0 12px 0; font-size: 18px; }
+ul { margin: 8px 0 0 16px; padding: 0; }
+.meta { color: var(--muted); font-size: 14px; }
+.badge {
+  display: inline-block;
+  background: #eef6ff;
+  color: var(--accent);
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 13px;
+  margin-right: 8px;
+}
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+.skill {
+  background: #f1f5f9;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 13px;
+  color: #0f172a;
+}
+.project {
+  border-left: 3px solid var(--accent);
+  padding: 12px 14px;
+  margin: 10px 0;
+  border-radius: 8px;
+  background: #fbfdff;
+}
+footer {
+  margin-top: 24px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  padding: 18px;
+}
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+a { color: var(--accent); text-decoration: none; }
+.small { font-size: 13px; color: var(--muted); }
